@@ -75,3 +75,4 @@ If your host offers a choice between software and GPU processing, select GPU. Vi
 Prodad and Vitascene are trademarks of ProDAD GmbH. Plugin compatibility depends on the host application's OFX implementation and its supported plugin versions. Refer to the vendor documentation for licensing terms.
 
 <!-- m:58d7aa83b7 -->
+
